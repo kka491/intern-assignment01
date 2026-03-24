@@ -16,6 +16,11 @@ class TodoViewModel(
     private val inputText = MutableStateFlow("")
 
     private val todos = repository.getTodos()
+        .stateIn(
+            viewModelScope,
+            SharingStarted.Eagerly,
+            emptyList(),
+        )
 
     init {
         viewModelScope.launch {
@@ -40,7 +45,7 @@ class TodoViewModel(
         )
     }.stateIn(
         viewModelScope,
-        SharingStarted.WhileSubscribed(5000),
+        SharingStarted.Eagerly,
         TodoScreenState(),
     )
 

@@ -76,6 +76,9 @@ kotlin {
         commonTest {
             dependencies {
                 implementation(libs.kotlin.test)
+                implementation(project(":model"))
+                implementation(libs.kotlinx.coroutines.test)
+                implementation(libs.koin.test)
             }
         }
 
