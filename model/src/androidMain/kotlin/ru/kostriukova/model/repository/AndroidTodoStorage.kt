@@ -9,7 +9,7 @@ import ru.kostriukova.model.domain.TodoItem
 import java.io.File
 
 class AndroidTodoStorage(
-    private val context: Context
+    context: Context
 ) : TodoStorage {
 
     private val file = File(context.filesDir, "todos.json")
@@ -24,7 +24,7 @@ class AndroidTodoStorage(
         try {
             val content = file.readText()
             json.decodeFromString<List<TodoItem>>(content)
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             emptyList()
         }
     }
