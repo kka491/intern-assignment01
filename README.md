@@ -102,8 +102,7 @@ intern-assignment01/
 │   └── src/
 │       ├── androidMain/
 │       │   ├── kotlin/ru/kostriukova/todo/
-│       │   │   ├── MainActivity.kt
-│       │   │   └── TodoScreen.kt
+│       │   │   └── MainActivity.kt
 │       │   └── res/
 │       └── build.gradle.kts
 ├── feature/
@@ -112,6 +111,7 @@ intern-assignment01/
 │       │   ├── kotlin/ru/kostriukova/feature/
 │       │   │   ├── TodoViewModel.kt
 │       │   │   ├── TodoScreenState.kt
+│       │   │   ├── TodoScreen.kt
 │       │   │   └── di/TodoModule.kt
 │       └── commonTest/
 │           └── kotlin/ru/kostriukova/feature/
